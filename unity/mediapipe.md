@@ -6,4 +6,11 @@
   - 6000.0.58f2の部分は自分のバージョンにする
 - [face_landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker)　これがなんでないのかよくわからん
   - .task を .byte にしてAssetsに置く
-- 
+  - 下記コードでもだいじょぶそう
+
+
+```
+        string modelPath = System.IO.Path.GetFullPath(
+            "Packages/com.github.homuler.mediapipe/PackageResources/MediaPipe/face_landmarker_v2_with_blendshapes.bytes"
+        );
+```
