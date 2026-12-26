@@ -1,3 +1,5 @@
+# ウィンドウ枠なし
+
 - Project -> Project Settings...
 	- Display
 		- Window
