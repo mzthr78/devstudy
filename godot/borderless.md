@@ -1,3 +1,9 @@
+- Project -> Project Settings...
+	- Display
+		- Window
+			- Borderless
+
+
 ```gdscript
 extends Node3D
 
